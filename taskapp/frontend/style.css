@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #e3e8f7;
+    color: #09071d;
+    font-family: "Segoe UI", "sans-serif";
+    padding: 30px 15px;
+    font-size: larger;
+
+}
+
+main {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: larger;
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+header p {
+    color: #66739b;
+    font-size: 15px;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: white;
+    padding: 25px;
+    border: 1px solid #ced7e9;
+    border-radius: 12px;
+    margin: 15px 0;
+    box-shadow: 0 4px 15px #94b2ee;
+}
+
+form label {
+    font-size: 15px;
+    font-weight: 500;
+    color: #172c54;
+}
+
+input,
+textarea {
+    width: 100%;
+    font: inherit;
+    padding: 12px;
+    border: 1px solid #a9b8d8;
+    border-radius: 6px;
+    color: #a9b8d8;
+    outline: none;
+    transition: 0.2s ease;
+
+}
+
+input:focus,
+textarea:focus {
+    border-color: #205ebb;
+    background: white;
+    box-shadow: 0 0 0 3px #66739b;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 5px;
+}
+
+button {
+
+    font: inherit;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: 1px solid #a9b8d8;
+    border-radius: 7px;
+    background: white;
+    color: #0c055d;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+}
+
+button:hover {
+    background: #dbe5fa;
+    transform: translateY(-1px);
+}
+
+
+button:focus-visible {
+    outline: 3px solid #0874d2;
+}
+
+
+#save {
+    background: #596cdb;
+    border: none;
+    color: white;
+}
+
+#save:hover {
+    background: #4255c5;
+}
+
+
+#cancel {
+    background: #f0f2f7;
+    color: #444;
+}
+
+
+[hidden] {
+    display: none !important;
+}
+
+#tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.card {
+    background: white;
+    border: 1px solid #d5dded;
+    border-left: 5px solid #596cdb;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+
+.card h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+
+.detail {
+    color: #606b85;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+.card.done {
+    border-left-color: #28a745;
+    background: #f4fcf6;
+}
+
+.done h2 {
+    text-decoration: line-through;
+    color: #788478;
+}
+
+
+#message {
+    min-height: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4255c5;
+}
+
+
+@media (max-width: 510px) {
+
+    body {
+        padding: 10px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    .actions button {
+        flex: 1;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}

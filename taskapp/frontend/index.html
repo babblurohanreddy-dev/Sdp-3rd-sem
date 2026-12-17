@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Smart Task Manager</h1>
+            <p id="summary">Loading tasks</p>
+        </header>
+
+        <form id="task-form">
+            <label for="title">Task Title</label>
+            <input id="title" minlength="5" maxlength="100" required>
+            <label for="description">Description</label>
+            <textarea id="description" maxlength="500" rows="2"></textarea>
+            <div class="actions">
+                <button id="save" type="submit">Add task</button>
+                <button id="cancel" type="button" hidden>Cancel edit</button>
+            </div>
+
+        </form>
+        <p id="message" role="status"></p>
+        <section aria-label="Tasks" id="tasks"></section>
+
+    </main>
+</body>
+
+</html>
